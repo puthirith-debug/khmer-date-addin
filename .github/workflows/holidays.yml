@@ -1,0 +1,42 @@
+# Every Monday: compare the published public holidays with Google and Nager.Date (tools/holiday-watch.js).
+# Changes both sources agree on are committed to gh-pages (GitHub Pages publishes them); anything unsure
+# is reported as an Issue. Copied from tools/public-repo in the private code repository.
+name: Public holidays
+on:
+  schedule:
+    - cron: "17 1 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+  actions: write
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: .watch
+          sparse-checkout: tools
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check holidays
+        run: node .watch/tools/holiday-watch.js
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish changes
+        run: |
+          git add holidays.json holidays.txt
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Update public holidays"
+          git push origin gh-pages
+      # GitHub pauses scheduled workflows after 60 days without commits; this keeps the schedule on.
+      - name: Keep the schedule enabled
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/holidays.yml/enable"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
