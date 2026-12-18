@@ -1,0 +1,106 @@
+Khmer Date — កាលបរិច្ឆេទខ្មែរ
+រក្សាសិទ្ធិ © ២០២៦ សារី ពុទ្ធិឫទ្ធិ (Sari Puthirith) · រក្សាសិទ្ធិគ្រប់យ៉ាង
+Copyright © 2026 Sari Puthirith. All rights reserved.
+
+====================================================================
+អាជ្ញាប័ណ្ណប្រើប្រាស់កម្មវិធី (ភាសាខ្មែរ)
+====================================================================
+
+១. ម្ចាស់សិទ្ធិ
+កម្មវិធី Khmer Date រួមមាន កូដកម្មវិធី add-in សម្រាប់ Word, Excel និង PowerPoint (កំណែ Online និង Offline),
+កម្មវិធីដំឡើង (Setup), គេហទំព័រ, រចនា logo និងរូបភាព, អត្ថបទ និងឯកសារណែនាំ (តទៅហៅថា «កម្មវិធី»)
+ជាស្នាដៃរបស់ សារី ពុទ្ធិឫទ្ធិ ដែលជាម្ចាស់សិទ្ធិអ្នកនិពន្ធ និងសិទ្ធិពាក់ព័ន្ធទាំងអស់ ស្របតាមច្បាប់ស្ដីពី
+សិទ្ធិអ្នកនិពន្ធ និងសិទ្ធិប្រហាក់ប្រហែល នៃព្រះរាជាណាចក្រកម្ពុជា និងសន្ធិសញ្ញាអន្តរជាតិ។
+ឈ្មោះ «Khmer Date», «កាលបរិច្ឆេទខ្មែរ», «Allinone» និង logo ជារបស់ម្ចាស់សិទ្ធិ។
+
+២. សិទ្ធិដែលអ្នកប្រើទទួលបាន
+ម្ចាស់សិទ្ធិអនុញ្ញាតឱ្យអ្នក ដោយមិនគិតថ្លៃ និងមិនផ្ដាច់មុខ៖
+  ក. ដំឡើង និងប្រើកម្មវិធីលើកុំព្យូទ័រ ឬឧបករណ៍ណាមួយ ក្នុងចំនួនមិនកំណត់;
+  ខ. ប្រើកម្មវិធីសម្រាប់ការងារផ្ទាល់ខ្លួន ការសិក្សា ការងាររដ្ឋ ឬការងារពាណិជ្ជកម្ម;
+  គ. ចែកចាយ និងលក់ឯកសារ ដែលអ្នកបានបង្កើតដោយប្រើកម្មវិធី (កាលបរិច្ឆេទ ប្រតិទិន តារាង) ដោយសេរី។
+តំណ (link) ទៅកាន់ទំព័រទាញយកផ្លូវការ អាចចែករំលែកបានដោយសេរី។
+
+៣. អ្វីដែលមិនអនុញ្ញាត
+លើកលែងតែមានការអនុញ្ញាតជាលាយលក្ខណ៍អក្សរពីម្ចាស់សិទ្ធិ អ្នកមិនត្រូវ៖
+  ក. ចម្លង កែប្រែ បកប្រែ ឬបង្កើតស្នាដៃដែលកើតចេញពីកូដ រចនា ឬរូបភាពរបស់កម្មវិធី;
+  ខ. បំបែក ឬទាញកូដចេញ (reverse engineer, decompile, disassemble) ឬរំលងវិធានការការពារបច្ចេកទេសណាមួយ,
+     លើកលែងតែក្នុងកម្រិតដែលច្បាប់អនុញ្ញាតយ៉ាងច្បាស់;
+  គ. លក់ ជួល ផ្ដល់អាជ្ញាប័ណ្ណបន្ត ឬដាក់កម្មវិធីក្នុងកញ្ចប់ផលិតផល ឬសេវាកម្មណាមួយ;
+  ឃ. ចែកចាយឯកសារដំឡើង (Setup.exe, zip, .dotm, .xlam, .ppam) ពីគេហទំព័រ ឬកន្លែងផ្សេងពីទំព័រផ្លូវការ;
+  ង. ដកចេញ ឬកែប្រែសេចក្ដីជូនដំណឹងអំពីសិទ្ធិអ្នកនិពន្ធ ឈ្មោះ ឬ logo;
+  ច. ប្រើឈ្មោះ ឬ logo ក្នុងលក្ខណៈដែលធ្វើឱ្យគេយល់ច្រឡំថាជាផលិតផល ឬការគាំទ្ររបស់ម្ចាស់សិទ្ធិ។
+អង្គភាពដែលចង់ចែកចាយកម្មវិធីក្នុងបណ្ដាញផ្ទៃក្នុងរបស់ខ្លួន អាចស្នើសុំការអនុញ្ញាតតាម email ខាងក្រោម។
+
+៤. ផ្នែករបស់ភាគីទីបី
+  • ពុម្ពអក្សរ Battambang ជារបស់ម្ចាស់របស់វា ហើយចែកចាយតាម SIL Open Font License 1.1 (មើល fonts\OFL.txt)។
+  • Microsoft Office, Office.js និងឈ្មោះ Word, Excel, PowerPoint ជារបស់ Microsoft Corporation។
+  • វិធីសាស្ត្រគណនាចន្ទគតិប្រពៃណី (ហារគុណ អវមាន បូតិថី) និងបញ្ជីថ្ងៃឈប់សម្រាករបស់រាជរដ្ឋាភិបាល
+    ជាចំណេះដឹងសាធារណៈ។ ម្ចាស់សិទ្ធិអះអាងសិទ្ធិលើកូដ និងការរៀបចំរបស់កម្មវិធីតែប៉ុណ្ណោះ
+    មិនមែនលើវិធីសាស្ត្រ ឬទិន្នន័យសាធារណៈទាំងនោះទេ។
+
+៥. ការធានា និងការទទួលខុសត្រូវ
+កម្មវិធីត្រូវបានផ្ដល់ជូន «តាមស្ថានភាពដែលមាន» ដោយគ្មានការធានាណាមួយ។ ម្ចាស់សិទ្ធិខិតខំឱ្យការគណនា
+ត្រឹមត្រូវ ប៉ុន្តែមិនទទួលខុសត្រូវចំពោះការខូចខាត ឬការបាត់បង់ណាមួយ ដែលកើតឡើងពីការប្រើកម្មវិធី
+ក្នុងកម្រិតអតិបរមាដែលច្បាប់អនុញ្ញាត។ សូមពិនិត្យកាលបរិច្ឆេទសំខាន់ៗ (ថ្ងៃបុណ្យ ថ្ងៃផុតកំណត់) ជាមួយ
+ប្រភពផ្លូវការ។
+
+៦. ការបញ្ចប់អាជ្ញាប័ណ្ណ
+បើអ្នកបំពានលក្ខខណ្ឌណាមួយ អាជ្ញាប័ណ្ណនេះត្រូវបញ្ចប់ដោយស្វ័យប្រវត្តិ ហើយអ្នកត្រូវលុបកម្មវិធីចេញ។
+
+៧. ច្បាប់ជាធរមាន
+អាជ្ញាប័ណ្ណនេះស្ថិតក្រោមច្បាប់នៃព្រះរាជាណាចក្រកម្ពុជា។ វិវាទត្រូវដោះស្រាយនៅតុលាការដែលមានសមត្ថកិច្ច
+នៅរាជធានីភ្នំពេញ។ បើអត្ថបទខ្មែរ និងអង់គ្លេសខុសគ្នា អត្ថបទខ្មែរជាគោល។
+
+ទំនាក់ទំនង៖ aioteam2026@gmail.com · https://puthirith-debug.github.io/khmer-date-addin/
+
+====================================================================
+SOFTWARE LICENCE (English)
+====================================================================
+
+1. Ownership
+Khmer Date, including the add-in code for Word, Excel and PowerPoint (online and offline versions), the
+installer, the website, the logo and images, and the text and documentation (the "Software"), is the work
+of Sari Puthirith, who owns all copyright and related rights in it under the Law on Copyright and Related
+Rights of the Kingdom of Cambodia and international treaties. The names "Khmer Date", "កាលបរិច្ឆេទខ្មែរ",
+"Allinone" and the logo belong to the owner.
+
+2. What you may do
+The owner grants you, free of charge and non-exclusively, the right to:
+  a. install and use the Software on any number of computers or devices;
+  b. use it for personal, educational, government or commercial work;
+  c. freely share and sell the documents you make with it (dates, calendars, tables).
+Links to the official download page may be shared freely.
+
+3. What you may not do
+Unless the owner has given written permission, you may not:
+  a. copy, modify, translate or make derivative works of the Software's code, design or images;
+  b. reverse engineer, decompile or disassemble it, or get around any technical protection, except to the
+     extent the law expressly allows;
+  c. sell, rent, sublicense or bundle the Software in any product or service;
+  d. distribute the installation files (Setup.exe, zip, .dotm, .xlam, .ppam) from any place other than
+     the official download page;
+  e. remove or change the copyright notices, names or logo;
+  f. use the names or logo in a way that suggests a product or endorsement of the owner.
+Organisations that want to deploy the Software on their internal network may ask for permission by email.
+
+4. Third-party parts
+  • The Battambang font belongs to its authors and is distributed under the SIL Open Font License 1.1
+    (see fonts\OFL.txt).
+  • Microsoft Office, Office.js and the names Word, Excel and PowerPoint belong to Microsoft Corporation.
+  • The traditional Khmer lunar calculation method and the government's public-holiday list are public
+    knowledge. The owner claims rights only in the Software's code and its presentation, not in those
+    methods or public data.
+
+5. No warranty, limitation of liability
+The Software is provided "as is", without warranty of any kind. The owner works to keep the calculations
+correct but, to the fullest extent the law allows, is not liable for any damage or loss arising from its
+use. Check important dates (holidays, deadlines) against official sources.
+
+6. Termination
+If you break any of these terms, this licence ends automatically and you must remove the Software.
+
+7. Governing law
+This licence is governed by the laws of the Kingdom of Cambodia. Disputes go to the competent courts in
+Phnom Penh. If the Khmer and English texts differ, the Khmer text prevails.
+
+Contact: aioteam2026@gmail.com · https://puthirith-debug.github.io/khmer-date-addin/
