@@ -1,6 +1,6 @@
 Khmer Date — កាលបរិច្ឆេទខ្មែរ
-រក្សាសិទ្ធិ © ២០២៦ សារី ពុទ្ធិឫទ្ធិ (Sari Puthirith) · រក្សាសិទ្ធិគ្រប់យ៉ាង
-Copyright © 2026 Sari Puthirith. All rights reserved.
+រក្សាសិទ្ធិ © ២០២៦ Allinone · រក្សាសិទ្ធិគ្រប់យ៉ាង
+Copyright © 2026 Allinone. All rights reserved.
 
 ====================================================================
 អាជ្ញាប័ណ្ណប្រើប្រាស់កម្មវិធី (ភាសាខ្មែរ)
@@ -9,7 +9,7 @@ Copyright © 2026 Sari Puthirith. All rights reserved.
 ១. ម្ចាស់សិទ្ធិ
 កម្មវិធី Khmer Date រួមមាន កូដកម្មវិធី add-in សម្រាប់ Word, Excel និង PowerPoint (កំណែ Online និង Offline),
 កម្មវិធីដំឡើង (Setup), គេហទំព័រ, រចនា logo និងរូបភាព, អត្ថបទ និងឯកសារណែនាំ (តទៅហៅថា «កម្មវិធី»)
-ជាស្នាដៃរបស់ សារី ពុទ្ធិឫទ្ធិ ដែលជាម្ចាស់សិទ្ធិអ្នកនិពន្ធ និងសិទ្ធិពាក់ព័ន្ធទាំងអស់ ស្របតាមច្បាប់ស្ដីពី
+ជាស្នាដៃរបស់ Allinone ដែលជាម្ចាស់សិទ្ធិអ្នកនិពន្ធ និងសិទ្ធិពាក់ព័ន្ធទាំងអស់ ស្របតាមច្បាប់ស្ដីពី
 សិទ្ធិអ្នកនិពន្ធ និងសិទ្ធិប្រហាក់ប្រហែល នៃព្រះរាជាណាចក្រកម្ពុជា និងសន្ធិសញ្ញាអន្តរជាតិ។
 ឈ្មោះ «Khmer Date», «កាលបរិច្ឆេទខ្មែរ», «Allinone» និង logo ជារបស់ម្ចាស់សិទ្ធិ។
 
@@ -60,7 +60,7 @@ SOFTWARE LICENCE (English)
 1. Ownership
 Khmer Date, including the add-in code for Word, Excel and PowerPoint (online and offline versions), the
 installer, the website, the logo and images, and the text and documentation (the "Software"), is the work
-of Sari Puthirith, who owns all copyright and related rights in it under the Law on Copyright and Related
+of Allinone, which owns all copyright and related rights in it under the Law on Copyright and Related
 Rights of the Kingdom of Cambodia and international treaties. The names "Khmer Date", "កាលបរិច្ឆេទខ្មែរ",
 "Allinone" and the logo belong to the owner.
 
