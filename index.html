@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<!-- Khmer Date. © 2026 All-in-One. All rights reserved. See LICENSE.txt. -->
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Khmer Date — កាលបរិច្ឆេទខ្មែរ សម្រាប់ Microsoft Office</title>
+  <link rel="icon" sizes="32x32" href="assets/icon-32.png" />
+  <link rel="icon" sizes="256x256" href="assets/icon-256.png" />
+  <link rel="stylesheet" href="taskpane.css" />
+  <style>
+    body { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; font-size: 15px; }
+    header { display: flex; gap: 14px; align-items: center; }
+    header img { width: 88px; height: 88px; flex: none; }
+    header h1 { font-size: 26px; }
+    .downloads { margin-top: 8px; }
+    .today { font-size: 18px; color: var(--accent); margin-top: 4px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+    .card h2 { font-size: 18px; }
+    .tag { display: inline-block; font-size: 12px; padding: 0 8px; border-radius: 10px; background: var(--accent-soft); color: var(--accent); }
+    a.btn { display: inline-block; margin: 6px 0; padding: 6px 14px; background: var(--accent); color: #fff; border-radius: 6px; text-decoration: none; }
+    a.btn.secondary { background: #fff; color: var(--accent); border: 1px solid var(--accent); }
+    ol { padding-left: 20px; margin: 6px 0; }
+    code { background: var(--bg); padding: 0 4px; border-radius: 4px; }
+    footer { margin-top: 24px; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="assets/icon-128.png" srcset="assets/icon-256.png 2x" alt="Khmer Date" />
+    <div>
+      <h1>កាលបរិច្ឆេទខ្មែរ សម្រាប់ Microsoft Office</h1>
+      <p class="muted">បញ្ចូលកាលបរិច្ឆេទចន្ទគតិ និងសុរិយគតិ ក្នុង Word, Excel និង PowerPoint</p>
+      <p class="today" id="today"></p>
+    </div>
+  </header>
+
+  <div class="grid">
+    <section class="card">
+      <span class="tag">ណែនាំសម្រាប់ Windows</span>
+      <h2>កំណែ Offline (មិនត្រូវការអ៊ីនធឺណិត)</h2>
+      <p class="small muted">Word, Excel, PowerPoint 2010 ឡើងទៅ លើ Windows</p>
+      <a class="btn" href="https://khmer-date.allinone-kh.workers.dev/download/exe?src=site">ទាញយក KhmerDate-Setup.exe</a>
+      <p class="small muted downloads" id="downloads" hidden></p>
+      <p class="small muted"><a href="downloads.html">ការទាញយកតាមប្រទេស</a></p>
+      <ol>
+        <li>បើកម្មវិធីរុករក (Edge) បង្ហាញ «KhmerDate-Setup.exe isn't commonly downloaded» ក្នុង Downloads៖ ចុច <b>…</b> (ចំណុចបី) › <b>Keep</b> ហើយបើមានសួរម្ដងទៀត ចុច <b>Show more › Keep anyway</b>។</li>
+        <li>បិទ Word, Excel និង PowerPoint។</li>
+        <li>ចុចពីរដងលើ <code>KhmerDate-Setup.exe</code>។ បើ Windows បង្ហាញ «Windows protected your PC» ចុច <b>More info › Run anyway</b>។</li>
+        <li>បើក Office ម្ដងទៀត — នឹងមានផ្ទាំង <b>កាលបរិច្ឆេទខ្មែរ</b> លើ Ribbon។</li>
+      </ol>
+      <p class="small muted">ហេតុអ្វីមានការព្រមាន? Setup នេះមិនទាន់មានហត្ថលេខាឌីជីថល (code signing) ហើយជាកម្មវិធីថ្មីដែលមានអ្នកទាញយកតិច ដូច្នេះ Windows និង Edge ព្រមានជាធម្មតា។ ទាញយកតែពីទំព័រនេះ ឬពី <a href="https://github.com/puthirith-debug/khmer-date-addin/releases">GitHub Releases</a> ប៉ុណ្ណោះ។</p>
+      <p class="small muted">ប្រតិទិនជ្រើសថ្ងៃ (ប្រើក្ដារចុចបាន) ប្រតិទិនមួយខែសម្រាប់បោះពុម្ព (Word, Excel) និងរូបមន្ត Excel <code>=KHMERLUNAR(A1)</code>។ លុបចេញវិញ៖ <b>Settings › Apps › Khmer Date › Uninstall</b>។
+      ចង់បាន zip? <a href="https://khmer-date.allinone-kh.workers.dev/download/zip?src=site">KhmerDate-Setup.zip</a> (extract រួចចុច <code>install.cmd</code>)។</p>
+    </section>
+
+    <section class="card">
+      <span class="tag">Windows · Mac · Office on the web</span>
+      <h2>កំណែ Web Add-in</h2>
+      <p class="small muted">Office 2016 ឡើងទៅ ឬ Microsoft 365 — ត្រូវការអ៊ីនធឺណិត</p>
+      <a class="btn secondary" href="manifest.xml" download>ទាញយក manifest.xml</a>
+      <ol>
+        <li><b>Office on the web / Microsoft 365</b>៖ ផ្ទាំង <b>Home › Add-ins › More Add-ins › My Add-ins › Upload My Add-in</b> រួចជ្រើស <code>manifest.xml</code>។</li>
+        <li><b>Mac</b>៖ ចម្លង <code>manifest.xml</code> ទៅ <code>~/Library/Containers/com.microsoft.Word/Data/Documents/wef</code> (ឬ Excel / PowerPoint) ហើយបើក Office ម្ដងទៀត។</li>
+        <li><b>Windows</b>៖ ក្នុង KhmerDate-Setup.zip មាន <code>install-web-addin.cmd</code> ដែលចុះឈ្មោះ manifest ឱ្យដោយស្វ័យប្រវត្តិ។</li>
+      </ol>
+      <a class="btn secondary" href="taskpane.html">មើលផ្ទាំងសាកល្បង</a>
+    </section>
+  </div>
+
+  <footer>
+    ការគណនាចន្ទគតិប្រើវិធីសាស្ត្រប្រពៃណី (ហារគុណ អវមាន បូតិថី) · ឆ្នាំ ១៨០០–២៣០០ ·
+    <a href="https://github.com/puthirith-debug/khmer-date-addin/releases">ទាញយក</a> ·
+    <a href="support.html">ជំនួយ</a> · <a href="downloads.html">ស្ថិតិទាញយក</a> · <a href="privacy.html">ឯកជនភាព</a> ·
+    <a href="LICENSE.txt">អាជ្ញាប័ណ្ណ</a><br>
+    © ២០២៦ All-in-One · រក្សាសិទ្ធិគ្រប់យ៉ាង · © 2026 All-in-One. All rights reserved.
+  </footer>
+
+  <script src="khmer-calendar.js"></script>
+  <script>
+    document.getElementById("today").textContent = KhmerCalendar.format(new Date(), "lunarFull");
+    // Download count: the sum over every release asset, from GitHub's public API (no sign-in, nothing sent
+    // about the visitor). Kept for an hour in this browser, since the API allows 60 requests an hour per address.
+    (function () {
+      var el = document.getElementById("downloads");
+      function show(n) {
+        if (!(n > 0)) return;
+        el.textContent = "បានទាញយកចំនួន " + KhmerCalendar.toKhmerDigits(n.toLocaleString("en-US")) + " ដង";
+        el.hidden = false;
+      }
+      try {
+        var c = JSON.parse(localStorage.getItem("kd-downloads") || "null");
+        if (c && Date.now() - c.t < 3600000) return show(c.n);
+      } catch (e) { /* storage blocked: just fetch */ }
+      fetch("https://api.github.com/repos/puthirith-debug/khmer-date-addin/releases?per_page=100")
+        .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+        .then(function (list) {
+          var n = 0;
+          list.forEach(function (rel) { (rel.assets || []).forEach(function (a) { n += a.download_count || 0; }); });
+          try { localStorage.setItem("kd-downloads", JSON.stringify({ t: Date.now(), n: n })); } catch (e) { /* ignore */ }
+          show(n);
+        })
+        .catch(function () { /* no count when GitHub is unreachable */ });
+    })();
+  </script>
+</body>
+</html>

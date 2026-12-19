@@ -1,0 +1,116 @@
+/* Khmer Date. © 2026 All-in-One. All rights reserved. See LICENSE.txt. */
+:root {
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --text: #1f2328;
+  --muted: #646b73;
+  --line: #e2e5e9;
+  --accent: #1f4e8c;
+  --accent-soft: #e8eef7;
+  --sil: #c2410c;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 12px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Khmer OS Siemreap", "Khmer UI", "Leelawadee UI", "Noto Sans Khmer", "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.head-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+button.lang { padding: 3px 10px; font-size: 12px; background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+header h1 { font-size: 20px; margin: 0; color: var(--accent); }
+h2 { font-size: 15px; margin: 0 0 6px; }
+.muted { color: var(--muted); margin: 0; }
+.small { font-size: 12px; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px;
+  margin-top: 12px;
+}
+label { display: block; margin-bottom: 4px; }
+.check { display: flex; gap: 6px; align-items: center; margin-top: 8px; }
+.row { display: flex; gap: 8px; align-items: center; }
+input[type="date"], input[type="number"], select {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: inherit;
+}
+button {
+  font: inherit;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  border-radius: 6px;
+  padding: 4px 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+button:hover { filter: brightness(1.1); }
+button:disabled { opacity: .45; cursor: not-allowed; }
+button.secondary { background: #fff; color: var(--accent); }
+button.icon { background: transparent; color: var(--accent); border: none; font-size: 20px; padding: 0 8px; }
+
+.formats { list-style: none; margin: 8px 0 0; padding: 0; }
+.formats li {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+}
+.formats li:first-child { border-top: none; }
+.formats .label { font-size: 12px; color: var(--muted); display: block; }
+.formats .text { white-space: pre-line; }
+
+.cal-head { display: flex; align-items: center; justify-content: space-between; }
+.cal-head h2 { margin: 0; text-align: center; }
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+  margin-top: 8px;
+  text-align: center;
+}
+.calendar .wd { font-size: 11px; color: var(--muted); }
+.calendar .cell {
+  border-radius: 6px;
+  padding: 2px 0;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+.calendar .cell:hover { background: var(--accent-soft); }
+.calendar .cell.selected { border-color: var(--accent); background: var(--accent-soft); }
+.calendar .cell .g { display: block; font-size: 14px; }
+.calendar .cell .l { display: block; font-size: 10px; color: var(--muted); line-height: 1.2; }
+.calendar .cell.sil .l { color: var(--sil); font-weight: 600; }
+.calendar .cell.today .g { color: var(--accent); font-weight: 700; }
+.dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sil); }
+.status { min-height: 1.4em; font-size: 12px; color: var(--accent); }
+.status.error { color: #b42318; }
+
+input[type="number"] { flex: 0 0 80px; }
+details summary { cursor: pointer; font-weight: 600; }
+details label { margin-top: 8px; }
+details select { width: 100%; }
+#refreshBtn { margin-top: 6px; white-space: normal; }
+.day-info { margin: 6px 0 0; font-size: 12px; color: var(--sil); }
+.calendar .cell.holiday { background: #fdecea; }
+.calendar .cell.holiday .g { color: #b42318; }
+.hol-box { display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: #fdecea; border: 1px solid #f3b8b2; }
+.holidays, .lookup { list-style: none; margin: 6px 0 0; padding: 0; font-size: 12px; }
+.holidays li, .lookup li { padding: 3px 0; border-top: 1px solid var(--line); display: flex; gap: 6px; justify-content: space-between; align-items: center; }
+.holidays .d { color: #b42318; white-space: nowrap; }
+.lookup button { padding: 0 8px; font-size: 12px; }
+
+.about summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.about p { margin: 8px 0 0; }
+.about .links a { color: var(--accent); }

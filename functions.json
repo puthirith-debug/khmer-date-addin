@@ -1,0 +1,152 @@
+{
+  "functions": [
+    {
+      "id": "LUNAR",
+      "name": "LUNAR",
+      "description": "Khmer lunar date (ចន្ទគតិ)",
+      "parameters": [
+        {
+          "name": "dateValue",
+          "description": "A date, or text as day/month/year",
+          "type": "any"
+        },
+        {
+          "name": "fullFormat",
+          "description": "TRUE (default): with weekday and BE year",
+          "type": "boolean",
+          "optional": true
+        },
+        {
+          "name": "khmerNumber",
+          "description": "TRUE (default): Khmer digits",
+          "type": "boolean",
+          "optional": true
+        }
+      ],
+      "result": {
+        "type": "string"
+      }
+    },
+    {
+      "id": "SOLAR",
+      "name": "SOLAR",
+      "description": "Khmer solar date (សុរិយគតិ)",
+      "parameters": [
+        {
+          "name": "dateValue",
+          "description": "A date, or text as day/month/year",
+          "type": "any"
+        },
+        {
+          "name": "fullFormat",
+          "description": "TRUE (default): with the weekday",
+          "type": "boolean",
+          "optional": true
+        },
+        {
+          "name": "khmerNumber",
+          "description": "TRUE (default): Khmer digits",
+          "type": "boolean",
+          "optional": true
+        }
+      ],
+      "result": {
+        "type": "string"
+      }
+    },
+    {
+      "id": "DATE",
+      "name": "DATE",
+      "description": "Khmer date in a style: lunarFull, lunarShort, solarFull, solarShort, numeric, official",
+      "parameters": [
+        {
+          "name": "dateValue",
+          "description": "A date, or text as day/month/year",
+          "type": "any"
+        },
+        {
+          "name": "style",
+          "description": "lunarFull (default), lunarShort, solarFull, solarShort, numeric or official",
+          "type": "string",
+          "optional": true
+        },
+        {
+          "name": "khmerNumber",
+          "description": "TRUE (default): Khmer digits",
+          "type": "boolean",
+          "optional": true
+        },
+        {
+          "name": "place",
+          "description": "Place for the official style, e.g. ខេត្តសៀមរាប",
+          "type": "string",
+          "optional": true
+        }
+      ],
+      "result": {
+        "type": "string"
+      }
+    },
+    {
+      "id": "HOLIDAY",
+      "name": "HOLIDAY",
+      "description": "Name of the Cambodian public holiday on a date, or empty",
+      "parameters": [
+        {
+          "name": "dateValue",
+          "description": "A date, or text as day/month/year",
+          "type": "any"
+        }
+      ],
+      "result": {
+        "type": "string"
+      }
+    },
+    {
+      "id": "FROMLUNAR",
+      "name": "FROMLUNAR",
+      "description": "Solar date of a lunar date, e.g. =KHMER.FROMLUNAR(2027,6,15,TRUE)",
+      "parameters": [
+        {
+          "name": "gregYear",
+          "description": "Year, e.g. 2027",
+          "type": "number"
+        },
+        {
+          "name": "lunarMonth",
+          "description": "1 = Migasir ... 12 = Kadeuk, 13/14 = Pathamasadh/Tutiyasadh",
+          "type": "number"
+        },
+        {
+          "name": "lunarDay",
+          "description": "1 to 15",
+          "type": "number"
+        },
+        {
+          "name": "waxing",
+          "description": "TRUE (default) = kert, FALSE = roch",
+          "type": "boolean",
+          "optional": true
+        }
+      ],
+      "result": {
+        "type": "number"
+      }
+    },
+    {
+      "id": "NUMBER",
+      "name": "NUMBER",
+      "description": "A number written with Khmer digits",
+      "parameters": [
+        {
+          "name": "value",
+          "description": "Number or text",
+          "type": "any"
+        }
+      ],
+      "result": {
+        "type": "string"
+      }
+    }
+  ]
+}

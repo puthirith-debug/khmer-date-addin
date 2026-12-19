@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<!-- Khmer Date. © 2026 All-in-One. All rights reserved. See LICENSE.txt. -->
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>កាលបរិច្ឆេទខ្មែរ</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <link rel="stylesheet" href="taskpane.css" />
+</head>
+<body>
+  <header>
+    <div class="head-row">
+      <h1 data-i18n="title">កាលបរិច្ឆេទខ្មែរ</h1>
+      <button id="langBtn" class="lang" type="button" lang="en">English</button>
+    </div>
+    <p id="hostInfo" class="muted" data-i18n="connecting">កំពុងភ្ជាប់ជាមួយ Office…</p>
+  </header>
+
+  <section class="card">
+    <label for="dateInput" data-i18n="pickDate">ជ្រើសរើសកាលបរិច្ឆេទ</label>
+    <div class="row">
+      <input type="date" id="dateInput" />
+      <button id="todayBtn" class="secondary" type="button" data-i18n="today">ថ្ងៃនេះ</button>
+    </div>
+    <label class="check"><input type="checkbox" id="khmerDigits" checked /> <span data-i18n="khmerDigits">ប្រើលេខខ្មែរ (០១២៣)</span></label>
+    <p id="dayInfo" class="day-info"></p>
+  </section>
+
+  <section class="card">
+    <details id="settings">
+      <summary data-i18n="settings">ការកំណត់</summary>
+      <label for="placeSelect" data-i18n="place">ទីកន្លែងក្នុងលិខិតរដ្ឋបាល</label>
+      <select id="placeSelect"></select>
+      <div id="wordSettings" hidden>
+        <label for="fontSelect" data-i18n="font">ពុម្ពអក្សរពេលបញ្ចូល (Word)</label>
+        <select id="fontSelect">
+          <option value="" data-i18n="fontNone">មិនប្ដូរ (ប្រើពុម្ពអក្សរបច្ចុប្បន្ន)</option>
+          <option>Khmer OS Siemreap</option>
+          <option>Khmer OS Battambang</option>
+          <option>Khmer OS Content</option>
+          <option>Khmer OS Muol Light</option>
+          <option>Khmer OS System</option>
+          <option>Khmer UI</option>
+          <option>Leelawadee UI</option>
+          <option>Noto Sans Khmer</option>
+          <option>Battambang</option>
+        </select>
+        <label class="check"><input type="checkbox" id="autoUpdate" /> <span data-i18n="auto">ថ្ងៃនេះ ប្ដូរស្វ័យប្រវត្តិ (ពុម្ពលិខិត)</span></label>
+        <p class="muted small" data-i18n="autoHelp">កាលបរិច្ឆេទដែលបញ្ចូលពេលធីកនេះ នឹងប្ដូរទៅថ្ងៃថ្មី ពេលចុច «ធ្វើបច្ចុប្បន្នភាព»។</p>
+        <button id="refreshBtn" class="secondary" type="button" data-i18n="refresh">ធ្វើបច្ចុប្បន្នភាពកាលបរិច្ឆេទក្នុងឯកសារ</button>
+      </div>
+    </details>
+  </section>
+
+  <section class="card">
+    <h2 data-i18n="formats">ទម្រង់កាលបរិច្ឆេទ</h2>
+    <p class="muted small" data-i18n="formatsHelp">ចុច «បញ្ចូល» ដើម្បីដាក់អត្ថបទត្រង់ទីតាំងដែលបានជ្រើស</p>
+    <ul id="formatList" class="formats"></ul>
+  </section>
+
+  <section class="card" id="autoCard" hidden>
+    <label class="check"><input type="checkbox" id="autoConvert" /> <span data-i18n="autoConvert">បម្លែងកាលបរិច្ឆេទដែលវាយ ទៅជាថ្ងៃចន្ទគតិពេញ</span></label>
+    <p class="muted small" data-i18n="autoConvertHelp">វាយកាលបរិច្ឆេទជា ថ្ងៃ/ខែ/ឆ្នាំ ដូចជា 18/12/2026 ឬ ១៨/១២/២០២៦ រួចចុច Space ឬ Enter (ក្នុង Excel ចុច Enter)។ ដំណើរការពេលផ្ទាំង Khmer Date នេះបើក។</p>
+  </section>
+
+  <section class="card" id="excelCard" hidden>
+    <h2 data-i18n="excelTitle">បម្លែងក្រឡា Excel</h2>
+    <p class="muted small" data-i18n="excelHelp">ជ្រើសក្រឡាដែលមានកាលបរិច្ឆេទ រួចចុចប៊ូតុងខាងក្រោម។ លទ្ធផលនឹងសរសេរក្នុងជួរឈរបន្ទាប់។</p>
+    <div class="row">
+      <select id="excelFormat"></select>
+      <button id="convertCellsBtn" type="button" data-i18n="convert">បម្លែង</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="cal-head">
+      <button id="prevMonth" class="icon" type="button" aria-label="ខែមុន" data-i18n-aria="prevMonth">‹</button>
+      <h2 id="calTitle"></h2>
+      <button id="nextMonth" class="icon" type="button" aria-label="ខែបន្ទាប់" data-i18n-aria="nextMonth">›</button>
+    </div>
+    <div id="calendar" class="calendar"></div>
+    <p class="muted small"><span class="dot"></span> <span data-i18n="legendSil">ថ្ងៃសីល (៨កើត ១៥កើត ៨រោច ១៤/១៥រោច)</span> &nbsp; <span class="hol-box"></span> <span data-i18n="legendHol">ថ្ងៃឈប់សម្រាក</span></p>
+    <button id="insertMonthBtn" class="secondary" hidden data-i18n="insertMonth">បញ្ចូលប្រតិទិនខែនេះ</button>
+    <ul id="holidayList" class="holidays"></ul>
+  </section>
+
+  <section class="card">
+    <h2 data-i18n="lookupTitle">រកថ្ងៃតាមចន្ទគតិ</h2>
+    <p class="muted small" data-i18n="lookupHelp">ឧ. ១៥កើត ខែពិសាខ ក្នុងឆ្នាំ ២០២៧ ត្រូវនឹងថ្ងៃណា?</p>
+    <div class="row">
+      <select id="lkDay" aria-label="ថ្ងៃ" data-i18n-aria="lkDay"></select>
+      <select id="lkPhase" aria-label="កើត ឬ រោច" data-i18n-aria="lkPhase"><option value="1" data-i18n="waxing">កើត</option><option value="0" data-i18n="waning">រោច</option></select>
+    </div>
+    <div class="row" style="margin-top:6px">
+      <select id="lkMonth" aria-label="ខែ" data-i18n-aria="lkMonth" style="flex:1 1 100%"></select>
+    </div>
+    <div class="row" style="margin-top:6px">
+      <input type="number" id="lkYear" min="1800" max="2299" aria-label="ឆ្នាំ" data-i18n-aria="lkYear" />
+      <button id="lkBtn" type="button" data-i18n="find">រក</button>
+    </div>
+    <ul id="lkResult" class="lookup"></ul>
+  </section>
+
+  <details class="card about" id="about">
+    <summary><span data-i18n="aboutTitle">អំពី</span> · <span id="aboutVer"></span></summary>
+    <p data-i18n="aboutDesc">កាលបរិច្ឆេទចន្ទគតិ និងសុរិយគតិខ្មែរ សម្រាប់ Word, Excel និង PowerPoint។</p>
+    <p class="muted small" data-i18n="aboutMethod">ការគណនាចន្ទគតិប្រើវិធីសាស្ត្រប្រពៃណី (ហារគុណ អវមាន បូតិថី) សម្រាប់ឆ្នាំ ១៨០០–២៣០០។</p>
+    <p class="small" data-i18n="aboutDev">អ្នកអភិវឌ្ឍ៖ All-in-One</p>
+    <p class="small muted" data-i18n="aboutCopy">© ២០២៦ All-in-One · រក្សាសិទ្ធិគ្រប់យ៉ាង</p>
+    <p class="small links">
+      <a href="index.html" target="_blank" rel="noopener" data-i18n="aboutSite">គេហទំព័រ</a> ·
+      <a href="support.html" target="_blank" rel="noopener" data-i18n="aboutSupport">ជំនួយ</a> ·
+      <a href="privacy.html" target="_blank" rel="noopener" data-i18n="aboutPrivacy">ឯកជនភាព</a> ·
+      <a href="LICENSE.txt" target="_blank" rel="noopener" data-i18n="aboutLicense">អាជ្ញាប័ណ្ណ</a>
+    </p>
+  </details>
+
+  <p id="status" class="status" role="status"></p>
+
+  <script src="khmer-calendar.js"></script>
+  <script src="taskpane.js"></script>
+</body>
+</html>

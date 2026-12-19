@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<!-- Khmer Date. © 2026 All-in-One. All rights reserved. See LICENSE.txt. -->
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>ការទាញយកតាមប្រទេស / Downloads by country — Khmer Date</title>
+  <link rel="icon" sizes="32x32" href="assets/icon-32.png" />
+  <link rel="stylesheet" href="taskpane.css" />
+  <style>
+    body { max-width: 640px; margin: 0 auto; padding: 24px 16px 48px; font-size: 15px; }
+    h1 { color: var(--accent); font-size: 22px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+    th, td { padding: 6px 8px; border-bottom: 1px solid #e3e6ea; text-align: left; }
+    th.n, td.n { text-align: right; font-variant-numeric: tabular-nums; }
+    .bar { height: 6px; background: var(--accent); border-radius: 3px; margin-top: 3px; }
+  </style>
+</head>
+<body>
+  <h1>ការទាញយកតាមប្រទេស</h1>
+  <p class="small muted" id="summary">កំពុងផ្ទុក…</p>
+  <table hidden id="t">
+    <thead><tr><th>ប្រទេស</th><th class="n">Setup.exe</th><th class="n">zip</th><th class="n">សរុប</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="small muted">រាប់តែការចុចប៊ូតុងទាញយកលើគេហទំព័រ និងក្នុង add-in ចាប់ពីថ្ងៃចាប់ផ្ដើមរាប់ប៉ុណ្ណោះ។ មិនរក្សាទុកព័ត៌មានផ្ទាល់ខ្លួនទេ — មើល <a href="privacy.html">ឯកជនភាព</a>។</p>
+  <p class="small muted" style="text-align:center">© ២០២៦ All-in-One · រក្សាសិទ្ធិគ្រប់យ៉ាង · <a href="index.html">Khmer Date</a></p>
+  <script src="khmer-calendar.js"></script>
+  <script src="download-links.js"></script>
+  <script>
+    (function () {
+      var k = KhmerCalendar.toKhmerDigits, sum = document.getElementById("summary");
+      var names;
+      try { names = new Intl.DisplayNames(["km", "en"], { type: "region" }); } catch (e) { names = null; }
+      function country(c) {
+        if (c === "XX") return "មិនស្គាល់";
+        try { return (names && names.of(c)) || c; } catch (e) { return c; }
+      }
+      fetch(KD_DOWNLOADS.stats, { cache: "no-store" })
+        .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+        .then(function (d) {
+          var since = d.since ? d.since.slice(0, 10) : "";
+          sum.textContent = "សរុប " + k(d.total) + " ដង" + (since ? " ចាប់ពី " + k(since) : "") + " · ពី " + k(d.countries.length) + " ប្រទេស";
+          var tb = document.querySelector("#t tbody"), max = d.countries.length ? d.countries[0].total : 1;
+          d.countries.forEach(function (c) {
+            var tr = document.createElement("tr");
+            var name = document.createElement("td");
+            name.textContent = country(c.country);
+            var bar = document.createElement("div");
+            bar.className = "bar"; bar.style.width = Math.max(4, Math.round(c.total / max * 100)) + "%";
+            name.appendChild(bar);
+            tr.appendChild(name);
+            [c.exe, c.zip, c.total].forEach(function (v) {
+              var td = document.createElement("td"); td.className = "n"; td.textContent = k(v); tr.appendChild(td);
+            });
+            tb.appendChild(tr);
+          });
+          document.getElementById("t").hidden = d.countries.length === 0;
+        })
+        .catch(function () { sum.textContent = "មិនអាចផ្ទុកទិន្នន័យបានទេ។ សូមព្យាយាមម្ដងទៀតពេលក្រោយ។"; });
+    })();
+  </script>
+</body>
+</html>
